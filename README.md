@@ -14,9 +14,9 @@ I work where people and technology meet. I'm a recruiter with over four years of
 ## Featured projects
 
 ### Canadian Organ Transplant Wait-List Analytics
-ETL, SQL and machine learning on CIHI's national transplant data. Found that Manitoba had **3.5 people waiting for every transplant** in 2022, the highest in Canada and almost 3 times the national rate. k-means clustering puts Manitoba in a group of its own.
+ETL, SQL and machine learning on CIHI's national transplant data. Found that Manitoba had **3.5 people waiting for every transplant** in 2022, the highest in Canada and almost 3 times the national rate. k-means clustering puts Manitoba in a group of its own, and a backtested time-series model forecasts national transplants and donors to 2027 from 37 years of data.
 
-`Python` `pandas` `scikit-learn` `SQL` `ETL` `matplotlib`
+`Python` `pandas` `scikit-learn` `statsmodels` `SQL` `ETL` `time-series forecasting`
 [Repo](https://github.com/Ntedros/canada-transplant-waitlist-analytics)
 
 ### Manitoba Work Rules Assistant *(v0.1, working prototype)*
