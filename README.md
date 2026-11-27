@@ -1,0 +1,66 @@
+# Hi, I'm Naod Tedros
+
+**Talent Acquisition & HR Technology | Freelance Software Developer**
+Winnipeg, Manitoba
+
+I work where people and technology meet. I'm a recruiter with over four years of full-cycle hiring experience, and I build the systems behind the work: HRIS and recruitment tools, data pipelines, dashboards and web apps for HR teams and small businesses.
+
+- Building now: **Manitoba Work Rules Assistant**, an AI tool that answers employment rule questions from public sources
+- Focus areas: HR technology, workflow automation, data analytics, web development
+- Open to: freelance projects, HR tech collaborations and recruiting conversations
+
+---
+
+## Featured projects
+
+### Himan's Kitchen website
+Website for an Eritrean and Egyptian restaurant in downtown Winnipeg. Menu pages, catering and party tray info, contact forms, a photo gallery and Square online ordering for pickup.
+
+`WordPress` `HTML` `CSS` `Square` `SEO`
+[Repo](https://github.com/Ntedros/himans-kitchen-website) · [Live site](https://himanskitchen.com)
+
+### Manitoba Work Rules Assistant *(in progress)*
+An AI assistant that answers questions about Manitoba employment rules, using only public sources. It cites where each answer comes from and is tested for accuracy. Built for both employers and workers.
+
+`Python` `RAG` `Vector search` `LLMs` `Next.js`
+[Repo](https://github.com/Ntedros/mb-work-rules-assistant)
+
+### Recruitment automation suite *(case study)*
+An end-to-end recruitment system built in Microsoft 365 for a Manitoba nonprofit with 30+ hiring managers.
+- Power Automate flows for reference checks, written assessments and document collection
+- SharePoint requisition and employee change request system
+- Power BI reporting and weekly manager digests
+
+`Power Automate` `SharePoint` `Power BI` `Power Apps` `Excel`
+*Private employer system. Write-up coming soon.*
+
+---
+
+## Projects in the pipeline
+
+| Project | What it will do | Stack |
+|---|---|---|
+| **Recruitment Pipeline Dashboard** | Tracks candidates from application to hire, with time-to-fill, source quality and hiring manager views | Next.js · TypeScript · PostgreSQL · Tailwind CSS |
+| **HR Data ETL Pipeline** | Pulls ATS and HRIS exports, cleans them and loads a reporting database for Power BI | Python · SQL · Docker |
+| **Onboarding Tracker** | New hire checklists, document collection and automatic reminders | Next.js · Node.js · REST APIs |
+| **Restaurant Ops Toolkit** | Catering invoices, deposits and order tracking for small restaurants | Python · Google Sheets API |
+
+---
+
+## Tech stack
+
+**Web:** ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
+
+**Data:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+
+**Automation:** ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?logo=powerautomate&logoColor=white) ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?logo=microsoftsharepoint&logoColor=white) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?logo=google&logoColor=white)
+
+**Tools:** ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+**HR systems:** Payworks · GetHired ATS · Indeed · LinkedIn
+
+---
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/naod-t-069818230)
