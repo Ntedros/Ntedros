@@ -6,7 +6,7 @@ Winnipeg, Manitoba
 I work where people and technology meet. I'm a recruiter with over four years of full-cycle hiring experience, and I build the systems behind the work: HRIS and recruitment tools, data pipelines, dashboards and web apps for HR teams and small businesses.
 
 - Building now: **Manitoba Work Rules Assistant**, an AI tool that answers employment rule questions from public sources
-- Focus areas: HR technology, workflow automation, data analytics, web development
+- Focus areas: HR technology, workforce optimization, workflow automation, data analytics, web development
 - Open to: freelance projects, HR tech collaborations and recruiting conversations
 
 ---
@@ -18,6 +18,12 @@ ETL, SQL and machine learning on CIHI's national transplant data. Found that Man
 
 `Python` `pandas` `scikit-learn` `statsmodels` `SQL` `ETL` `time-series forecasting`
 [Repo](https://github.com/Ntedros/canada-transplant-waitlist-analytics)
+
+### 24/7 Staff Scheduling Optimizer
+Builds group home schedules with Google OR-Tools that follow Manitoba overtime and weekly rest rules, contracts and availability. On a sample home it cut labour cost 8.3% and overtime from 88 hours to zero against a coordinator-style schedule, and proves the result is optimal in under a second.
+
+`Python` `Google OR-Tools` `Constraint programming` `Optimization`
+[Repo](https://github.com/Ntedros/shift-scheduling-optimizer)
 
 ### Manitoba Work Rules Assistant *(v0.1, working prototype)*
 An AI assistant that answers questions about Manitoba employment rules from 23 official fact sheets. BM25 search built from scratch, cited answers with Claude, an accuracy test set, and Docker.
