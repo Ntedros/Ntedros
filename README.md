@@ -1,6 +1,6 @@
 # Hi, I'm Naod Tedros
 
-**Talent Acquisition & HR Technology | Freelance Software Developer**<br>
+**Talent Acquisition & HR Technology | Freelance  Developer**<br>
 Winnipeg, Manitoba
 
 I work where people and technology meet. I'm a recruiter with over four years of full-cycle hiring experience, and I build the systems behind the work: HRIS and recruitment tools, data pipelines, dashboards and web apps for HR teams and small businesses.
