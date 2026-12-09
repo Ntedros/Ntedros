@@ -5,7 +5,7 @@ Winnipeg, Manitoba
 
 I work where people and technology meet. I'm a recruiter with over four years of full-cycle hiring experience, and I build the systems behind the work: HRIS and recruitment tools, data pipelines, dashboards and web apps for HR teams and small businesses.
 
-- Latest: **Boreal Hiring**, a full applicant tracking system with swipe review for hiring managers ([live demo](https://hiring-app-delta.vercel.app))
+- Latest: **Lumahire**, a hiring and HR app (ATS plus HRIS) with swipe review for hiring managers ([live demo](https://hiring-app-delta.vercel.app))
 - Focus areas: HR technology, workforce optimization, workflow automation, data analytics, web development
 - Open to: freelance projects, HR tech collaborations and recruiting conversations
 
@@ -13,16 +13,16 @@ I work where people and technology meet. I'm a recruiter with over four years of
 
 ## Featured projects
 
-### Boreal Hiring: applicant tracking system
-A full hiring app, built the way Greenhouse and Lever work: jobs, a drag-and-drop pipeline, candidate profiles with notes and a timeline, interviews with scorecards, offers with approvals, reports and role-based access. Its signature feature is **swipe review**: hiring managers swipe right to invite to interview, left to pass, or up to flag for a second look, with the match score, skills and recruiter note on each card. One-click demo logins for recruiter, hiring manager and interviewer.
+### Lumahire: hiring and HR app (ATS + HRIS)
+A full hiring app, built the way Greenhouse and Lever work: jobs, a drag-and-drop pipeline, candidate profiles with notes and a timeline, interviews with scorecards, offers with approvals, reports and role-based access. Its signature feature is **swipe review**: hiring managers swipe right to invite to interview, left to pass, or up to flag for a second look, with the match score, skills and recruiter note on each card. One-click demo logins for recruiter, hiring manager and interviewer. The People side adds an HRIS with employee profiles, timesheets, time off and document signing.
 
-![Swipe review in Boreal Hiring](assets/boreal-hiring-swipe-review.jpg)
+![Swipe review in Lumahire](assets/boreal-hiring-swipe-review.jpg)
 
 `Next.js 15` `TypeScript` `PostgreSQL` `Supabase` `Tailwind CSS` `Vercel` `Vitest` `GitHub Actions`
 [Live demo](https://hiring-app-delta.vercel.app)
 
 ### HR Data Pipeline
-Takes messy exports from an old ATS and HRIS (Excel and CSV), cleans and de-duplicates them, logs every problem, and loads a hiring database with metric views for time to fill, source quality and offer acceptance. On the sample data: 958 rows in, 931 loaded, 23 duplicates merged and 4 bad rows set aside for review. It also loads the Boreal Hiring demo every night.
+Takes messy exports from an old ATS and HRIS (Excel and CSV), cleans and de-duplicates them, logs every problem, and loads a hiring database with metric views for time to fill, source quality and offer acceptance. On the sample data: 958 rows in, 931 loaded, 23 duplicates merged and 4 bad rows set aside for review. It also loads the Lumahire demo every night.
 
 `Python` `pandas` `PostgreSQL` `SQL` `Docker` `pytest` `GitHub Actions`
 [Repo](https://github.com/Ntedros/hr-data-pipeline)
