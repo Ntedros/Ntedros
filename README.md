@@ -51,24 +51,6 @@ Website for an Eritrean and Egyptian restaurant in downtown Winnipeg. Menu pages
 `WordPress` `HTML` `CSS` `Square` `SEO`
 [Repo](https://github.com/Ntedros/himans-kitchen-website) · [Live site](https://himanskitchen.com)
 
-### Recruitment automation suite *(case study)*
-An end-to-end recruitment system built in Microsoft 365 for a Manitoba nonprofit with 30+ hiring managers.
-- Power Automate flows for reference checks, written assessments and document collection
-- SharePoint requisition and employee change request system
-- Power BI reporting and weekly manager digests
-
-`Power Automate` `SharePoint` `Power BI` `Power Apps` `Excel`
-*Private employer system. Write-up coming soon.*
-
----
-
-## Projects in the pipeline
-
-| Project | What it will do | Stack |
-|---|---|---|
-| **Onboarding Tracker** | New hire checklists, document collection and automatic reminders | Next.js · Node.js · REST APIs |
-| **Restaurant Ops Toolkit** | Catering invoices, deposits and order tracking for small restaurants | Python · Google Sheets API |
-
 ---
 
 ## Tech stack
